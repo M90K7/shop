@@ -1,0 +1,9 @@
+{
+  "chat.mcp.serverSampling": {
+    "shop/.vscode/mcp.json: angular-cli": {
+      "allowedModels": [
+        "github.copilot-chat/gpt-5-mini"
+      ]
+    }
+  }
+}
